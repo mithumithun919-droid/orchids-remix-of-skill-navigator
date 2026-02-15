@@ -1,0 +1,7 @@
+{
+  "projectId": "a3db0fd0-f8f9-496a-9d7d-ba3dc46bf24b",
+  "createdAt": 1771126285447,
+  "version": "1.0",
+  "startupCommands": ["bun install && bunx vite --host 0.0.0.0 --port 5173"],
+  "templateId": "any"
+}
